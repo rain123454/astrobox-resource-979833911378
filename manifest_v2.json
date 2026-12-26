@@ -10,7 +10,7 @@
       "media/shot1798292101.png"
     ],
     "icon": "media/wlan-icon-a.webp",
-    "cover": "media/wlan-card-cover.png",
+    "cover": "media/11801.png",
     "author": [
       {
         "name": "w5",
@@ -26,5 +26,7 @@
       "versionCode": 65538
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
