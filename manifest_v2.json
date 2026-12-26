@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979833911378",
+    "restype": "watchface",
+    "name": "WLAN模块",
+    "description": "WLAN无法在手表上输密码连接？一定要在手机上？不不，这个表盘可以直接在手表上输密码连接wlan\ntip：在4/4连接时会卡是正常的，因为在连接，只要不重启都正常，仅支持s5 蓝牙版4.103.055",
+    "preview": [
+      "media/shot1798288497.png",
+      "media/shot1798288514.png",
+      "media/shot1798292101.png"
+    ],
+    "icon": "media/wifi-icon-2048.webp",
+    "cover": "media/wlan-module-poster-v2-1200x800 (1).png",
+    "author": [
+      {
+        "name": "w5",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmws5": {
+      "version": "1.0.2",
+      "file_name": "downloads/WLAN055-4.103.055-S5-p62.face",
+      "versionCode": 65538
+    }
+  },
+  "ext": {}
+}
