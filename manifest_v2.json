@@ -3,14 +3,14 @@
     "id": "979833911378",
     "restype": "watchface",
     "name": "WLAN模块",
-    "description": "WLAN无法在手表上输密码连接？一定要在手机上？不不，这个表盘可以直接在手表上输密码连接wlan\ntip：在4/4连接时会卡是正常的，因为在连接，只要不重启都正常，仅支持s5 蓝牙版4.103.055",
+    "description": "WLAN无法在手表上输密码连接？一定要在手机上？不不，这个表盘可以直接在手表上输密码连接wlan\ntip：在4/4连接时会卡是正常的，因为在连接，重启也是正常的，仅支持s5 蓝牙版4.103.055，其他机型或版本不要安装！变砖概不负责",
     "preview": [
       "media/shot1798288497.png",
       "media/shot1798288514.png",
       "media/shot1798292101.png"
     ],
-    "icon": "media/wlan-icon-a.webp",
-    "cover": "media/11801.png",
+    "icon": "media/11914.webp",
+    "cover": "media/11922.png",
     "author": [
       {
         "name": "w5",
