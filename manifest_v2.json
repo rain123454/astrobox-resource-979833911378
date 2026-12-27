@@ -21,10 +21,21 @@
   "links": [],
   "downloads": {
     "xmws5": {
-      "version": "1.0.2",
-      "file_name": "downloads/WLAN055-4.103.055-S5-p62.face",
-      "versionCode": 65538
+      "version": "1.1.0",
+      "file_name": "downloads/WLAN055-LIST12-4.103.055-S5-p62-v1.1.0.face",
+      "versionCode": 65792,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "1.UI换新包括全中文显示\n2.修复连接热点网络不能使用的问题"
+        }
+      ]
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "1.1.0",
+      "strategy": "prompt"
+    }
+  }
 }
