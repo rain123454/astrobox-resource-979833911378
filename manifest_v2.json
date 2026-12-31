@@ -40,7 +40,6 @@
       "version": "2.0.1",
       "strategy": "prompt",
       "reason": "大版本推荐更新"
-    },
-    "enableAstroBoxCreatorFeatures": true
+    }
   }
 }
