@@ -2,15 +2,14 @@
   "item": {
     "id": "979833911378",
     "restype": "watchface",
-    "name": "WLAN模块",
-    "description": "WLAN无法在手表上输密码连接？一定要在手机上？不不，这个表盘可以直接在手表上输密码连接wlan\ntip：在4/4连接时会卡是正常的，因为在连接，重启也是正常的，仅支持s5 蓝牙版4.103.055，其他机型或版本不要安装！变砖概不负责\n\nESIM版等正式版推送再适配\nQQ交流群:1139413597",
+    "name": "WLAN表盘",
+    "description": "WLAN无法在手表上输密码连接？一定要在手机上？不不，这个表盘可以直接在手表上输密码连接wlan\ntip：连接时会卡是正常的，因为在连接，重启也是正常的，仅支持s5 蓝牙版4.103.084，s5Esim版 4.113.084，其他机型或版本不要安装！变砖概不负责\nESIM版已适配\nQQ交流群:1139413597",
     "preview": [
-      "media/shot1798288497.png",
-      "media/shot1798288514.png",
-      "media/shot1798292101.png"
+      "media/shot1798716454.png",
+      "media/shot1798716462.png"
     ],
     "icon": "media/11914.webp",
-    "cover": "media/11922.png",
+    "cover": "media/IMG_20261231_192243.png",
     "author": [
       {
         "name": "w5",
@@ -21,10 +20,14 @@
   "links": [],
   "downloads": {
     "xmws5": {
-      "version": "1.1.0",
-      "file_name": "downloads/WLAN055-LIST12-4.103.055-S5-p62-v1.1.0.face",
-      "versionCode": 65792,
+      "version": "2.0.1",
+      "file_name": "downloads/WLAN-TABLET-084-UNIVERSAL-v2.0.1.face",
+      "versionCode": 131073,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "1.新增Esim版\n2.适配蓝牙版4.103.084固件\n3.更名为WLAN表盘\n4.修复了第一次点击扫描会重启的问题\n5.连接进度显示具体进度\n6.密码输入时可隐藏或不隐藏"
+        },
         {
           "version": "1.1.0",
           "content": "1.换新UI包括全中文显示\n2.修复连接热点无法使用的问题"
@@ -34,8 +37,10 @@
   },
   "ext": {
     "forceUpdate": {
-      "version": "1.1.0",
-      "strategy": "prompt"
-    }
+      "version": "2.0.1",
+      "strategy": "prompt",
+      "reason": "大版本推荐更新"
+    },
+    "enableAstroBoxCreatorFeatures": true
   }
 }
