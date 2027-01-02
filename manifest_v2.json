@@ -3,7 +3,7 @@
     "id": "979833911378",
     "restype": "watchface",
     "name": "WLAN模块",
-    "description": "WLAN无法在手表上输密码连接？一定要在手机上？不不，这个表盘可以直接在手表上输密码连接wlan\ntip：连接时会卡是正常的，因为在连接，重启也是正常的，仅支持s5 蓝牙版4.103.084，s5Esim版 4.113.084，其他机型或版本不要安装！变砖概不负责\nESIM版已适配\nQQ交流群:1139413597",
+    "description": "WLAN无法在手表上输密码连接？一定要在手机上？不不，这个表盘可以直接在手表上输密码连接wlan\ntip：连接时会卡是正常的，因为在连接，重启也是正常的，仅支持s5 蓝牙版4.103.084，s5Esim版 4.113.084，s5 41mm 4.101.038，其他机型或版本不要安装！变砖概不负责\ns5 41mm，ESIM版已适配\nQQ交流群:1139413597",
     "preview": [
       "media/shot1798725037.png",
       "media/shot1798725087.png"
@@ -33,14 +33,28 @@
           "content": "1.换新UI包括全中文显示\n2.修复连接热点无法使用的问题"
         }
       ]
+    },
+    "xmws541": {
+      "version": "2.0.2",
+      "file_name": "downloads/WLAN-MODULE-S5-41MM-v2.0.2.face",
+      "versionCode": 131074,
+      "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "1.首版本支持"
+        }
+      ],
+      "sha256": "8cf8468087f7c3164065863c731b74ee0eae9096628780db8119df05925925f4"
     }
   },
   "ext": {
     "forceUpdate": {
       "version": "2.0.1",
-      "strategy": "prompt",
-      "reason": "大版本推荐更新"
+      "strategy": "prompt"
     },
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "resourceCryptoV2": {
+      "xmws541": "8cf8468087f7c3164065863c731b74ee0eae9096628780db8119df05925925f4"
+    }
   }
 }
