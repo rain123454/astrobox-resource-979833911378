@@ -20,10 +20,14 @@
   "links": [],
   "downloads": {
     "xmws5": {
-      "version": "2.0.1",
-      "file_name": "downloads/WLAN-TABLET-084-UNIVERSAL-v2.0.1.face",
-      "versionCode": 131073,
+      "version": "2.1.0",
+      "file_name": "downloads/WLAN-TABLET-084-UNIVERSAL-v2.1.0.face",
+      "versionCode": 131328,
       "updatelogs": [
+        {
+          "version": "2.1.0",
+          "content": "1.增加测速功能\n2.修复了第一次点击扫描会重启的问题"
+        },
         {
           "version": "2.0.1",
           "content": "1.新增Esim版\n2.适配蓝牙版4.103.084固件\n3.修复了第一次点击扫描会重启的问题\n4.连接进度显示具体进度\n5.密码输入时可隐藏或不隐藏"
@@ -32,29 +36,36 @@
           "version": "1.1.0",
           "content": "1.换新UI包括全中文显示\n2.修复连接热点无法使用的问题"
         }
-      ]
+      ],
+      "sha256": "fe962b9e3c1bd0f5ec614a678633aaa026f0669ce977929b90d04dee587db346"
     },
     "xmws541": {
-      "version": "2.0.2",
-      "file_name": "downloads/WLAN-MODULE-S5-41MM-v2.0.2.face",
-      "versionCode": 131074,
+      "version": "2.1.0",
+      "file_name": "downloads/WLAN-MODULE-S5-41MM-v2.1.0.face",
+      "versionCode": 131328,
       "updatelogs": [
+        {
+          "version": "2.1.0",
+          "content": "1.增加测速功能\n2.修复了第一次点击扫描会重启的问题"
+        },
         {
           "version": "2.0.2",
           "content": "1.首版本支持"
         }
       ],
-      "sha256": "df9a652eb08dd2f04c910c4b0cd7ac2679b10998c5dbc3f12d49f1b2ae3c0f18"
+      "sha256": "5a754b46432d56fac5a9499605fb3adfde3396f82e1490b5a20390410154f826"
     }
   },
   "ext": {
     "forceUpdate": {
-      "version": "2.0.1",
-      "strategy": "prompt"
+      "version": "2.1.0",
+      "strategy": "prompt",
+      "reason": "1.增加测速功能\n2.修复了第一次点击扫描会重启的问题"
     },
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
-      "xmws541": "df9a652eb08dd2f04c910c4b0cd7ac2679b10998c5dbc3f12d49f1b2ae3c0f18"
+      "xmws5": "fe962b9e3c1bd0f5ec614a678633aaa026f0669ce977929b90d04dee587db346",
+      "xmws541": "5a754b46432d56fac5a9499605fb3adfde3396f82e1490b5a20390410154f826"
     }
   }
 }
