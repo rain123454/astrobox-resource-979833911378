@@ -44,7 +44,7 @@
           "content": "1.首版本支持"
         }
       ],
-      "sha256": "8cf8468087f7c3164065863c731b74ee0eae9096628780db8119df05925925f4"
+      "sha256": "df9a652eb08dd2f04c910c4b0cd7ac2679b10998c5dbc3f12d49f1b2ae3c0f18"
     }
   },
   "ext": {
@@ -54,7 +54,7 @@
     },
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
-      "xmws541": "8cf8468087f7c3164065863c731b74ee0eae9096628780db8119df05925925f4"
+      "xmws541": "df9a652eb08dd2f04c910c4b0cd7ac2679b10998c5dbc3f12d49f1b2ae3c0f18"
     }
   }
 }
